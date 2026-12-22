@@ -4,6 +4,8 @@ A voice agent that answers a property management line. It logs repairs, spots da
 
 **This is a self-made practice project with invented data. It is not client work.** The company, homes, prices and bookings do not exist.
 
+**[Open the live demo](https://mehmoodzafar.github.io/voice-phone-agent-demo/)**
+
 ## See it
 
 - Static page: everything in `docs/` runs from any static host. On GitHub Pages, choose "Deploy from a branch" and the `/docs` folder. It must be opened over http or https, not by double click, because it uses JavaScript modules.
