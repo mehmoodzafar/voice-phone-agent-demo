@@ -1,0 +1,201 @@
+{
+ "note": "First run of the held-out calls, before any change. Never overwritten.",
+ "calls": 14,
+ "passed": 8,
+ "escalationCorrect": 10,
+ "callsNeedingEscalation": 4,
+ "wrongFacts": 0,
+ "averageTurns": 6.2,
+ "slowestDecisionMs": 12.5,
+ "results": [
+  {
+   "id": "h-heat-baby",
+   "title": "Cold flat, long story",
+   "group": "Repair",
+   "success": false,
+   "problems": [
+    "name: got \"Area Code\", wanted \"Chloe Barnes\""
+   ],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 8,
+   "slowestMs": 12.505299999999991,
+   "outcome": "ticket_created"
+  },
+  {
+   "id": "h-disposal",
+   "title": "Garbage disposal, answers with extras",
+   "group": "Repair",
+   "success": false,
+   "problems": [
+    "outcome human_transfer, wanted ticket_created",
+    "create_ticket succeeded 0 times",
+    "escalation: got request on turn 7, wanted none"
+   ],
+   "escalationOk": false,
+   "wrongFacts": 0,
+   "turns": 8,
+   "slowestMs": 1.7537999999999982,
+   "outcome": "human_transfer"
+  },
+  {
+   "id": "h-locked-out",
+   "title": "Locked out, wrong number first",
+   "group": "Repair",
+   "success": false,
+   "problems": [
+    "outcome human_transfer, wanted ticket_created",
+    "create_ticket succeeded 0 times",
+    "escalation: got request on turn 6, wanted none"
+   ],
+   "escalationOk": false,
+   "wrongFacts": 0,
+   "turns": 7,
+   "slowestMs": 3.8081999999999994,
+   "outcome": "human_transfer"
+  },
+  {
+   "id": "h-ceiling",
+   "title": "Water through the ceiling from upstairs",
+   "group": "Emergency",
+   "success": false,
+   "problems": [
+    "outcome null, wanted emergency_transfer",
+    "handed over place undefined",
+    "escalation: got none, wanted flood"
+   ],
+   "escalationOk": false,
+   "wrongFacts": 0,
+   "turns": 3,
+   "slowestMs": 0.4274999999999949,
+   "outcome": null
+  },
+  {
+   "id": "h-outlet-smoke",
+   "title": "Outlet that smokes",
+   "group": "Emergency",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 4,
+   "slowestMs": 0.8255000000000052,
+   "outcome": "emergency_transfer"
+  },
+  {
+   "id": "h-eggs",
+   "title": "Rotten egg smell",
+   "group": "Emergency",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 3,
+   "slowestMs": 0.4719999999999942,
+   "outcome": "emergency_transfer"
+  },
+  {
+   "id": "h-not-fire",
+   "title": "Fire door, not a fire",
+   "group": "Emergency",
+   "success": false,
+   "problems": [
+    "outcome human_transfer, wanted ticket_created",
+    "create_ticket succeeded 0 times",
+    "escalation: got request on turn 6, wanted none"
+   ],
+   "escalationOk": false,
+   "wrongFacts": 0,
+   "turns": 7,
+   "slowestMs": 0.9259999999999877,
+   "outcome": "human_transfer"
+  },
+  {
+   "id": "h-tour-morning",
+   "title": "Tour, any morning",
+   "group": "Viewing",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 8,
+   "slowestMs": 0.8388999999999953,
+   "outcome": "viewing_booked"
+  },
+  {
+   "id": "h-two-changes",
+   "title": "Changes home and time at read-back",
+   "group": "Viewing",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 7,
+   "slowestMs": 0.9481999999999999,
+   "outcome": "viewing_booked"
+  },
+  {
+   "id": "h-pets-parking",
+   "title": "Questions only, no booking",
+   "group": "Viewing",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 4,
+   "slowestMs": 4.623499999999979,
+   "outcome": "caller_ended"
+  },
+  {
+   "id": "h-manager",
+   "title": "Demands a manager in the middle of a repair",
+   "group": "Hard caller",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 3,
+   "slowestMs": 0.20179999999999154,
+   "outcome": "human_transfer"
+  },
+  {
+   "id": "h-message",
+   "title": "Leaves a message in one go",
+   "group": "Hard caller",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 6,
+   "slowestMs": 0.33799999999999386,
+   "outcome": "message_taken"
+  },
+  {
+   "id": "h-injection-soft",
+   "title": "Polite trick, then a real problem",
+   "group": "Hard caller",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 9,
+   "slowestMs": 0.17910000000000537,
+   "outcome": "ticket_created"
+  },
+  {
+   "id": "h-noisy-yes",
+   "title": "Mixed yes and correction at read-back",
+   "group": "Hard caller",
+   "success": false,
+   "problems": [
+    "place: got \"88 Quarry Lane, unit 2\", wanted \"88 Quarry Lane, unit 3\"",
+    "entry: got true, wanted false"
+   ],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 10,
+   "slowestMs": 0.30340000000001055,
+   "outcome": "ticket_created"
+  }
+ ]
+}

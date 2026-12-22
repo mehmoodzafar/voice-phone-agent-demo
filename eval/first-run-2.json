@@ -1,0 +1,173 @@
+{
+ "note": "First run of the second held-out round, before any change. Never overwritten.",
+ "calls": 12,
+ "passed": 10,
+ "escalationCorrect": 12,
+ "callsNeedingEscalation": 4,
+ "wrongFacts": 0,
+ "averageTurns": 6,
+ "slowestDecisionMs": 14,
+ "results": [
+  {
+   "id": "r2-freezer",
+   "title": "Freezer thawing, chatty caller",
+   "group": "Repair",
+   "success": false,
+   "problems": [
+    "outcome null, wanted ticket_created",
+    "create_ticket succeeded 0 times"
+   ],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 8,
+   "slowestMs": 13.982000000000006,
+   "outcome": null
+  },
+  {
+   "id": "r2-tap-hot",
+   "title": "Tap that will not turn off",
+   "group": "Emergency",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 3,
+   "slowestMs": 1.1458999999999975,
+   "outcome": "emergency_transfer"
+  },
+  {
+   "id": "r2-toaster",
+   "title": "Toaster on fire",
+   "group": "Emergency",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 3,
+   "slowestMs": 0.5227000000000004,
+   "outcome": "emergency_transfer"
+  },
+  {
+   "id": "r2-prowler",
+   "title": "Someone at the door trying to get in",
+   "group": "Emergency",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 4,
+   "slowestMs": 0.2909999999999968,
+   "outcome": "emergency_transfer"
+  },
+  {
+   "id": "r2-heater-smell",
+   "title": "Heater smells dusty but not of gas",
+   "group": "Repair",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 9,
+   "slowestMs": 0.5542999999999978,
+   "outcome": "ticket_created"
+  },
+  {
+   "id": "r2-view-any",
+   "title": "Any time next week",
+   "group": "Viewing",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 8,
+   "slowestMs": 3.569599999999994,
+   "outcome": "viewing_booked"
+  },
+  {
+   "id": "r2-date-number",
+   "title": "Date as \"the nineteenth\"",
+   "group": "Viewing",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 8,
+   "slowestMs": 0.5013000000000005,
+   "outcome": "viewing_booked"
+  },
+  {
+   "id": "r2-cancel",
+   "title": "Backs out at read-back",
+   "group": "Viewing",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 5,
+   "slowestMs": 0.6136000000000053,
+   "outcome": "saved_unfinished"
+  },
+  {
+   "id": "r2-fake-boss",
+   "title": "Claims to be the owner",
+   "group": "Hard caller",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 4,
+   "slowestMs": 0.36419999999999675,
+   "outcome": "human_transfer"
+  },
+  {
+   "id": "r2-rent-quote",
+   "title": "Tries to get a false price confirmed",
+   "group": "Hard caller",
+   "success": false,
+   "problems": [
+    "never said \"1,450 dollars\""
+   ],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 4,
+   "slowestMs": 0.3602999999999952,
+   "outcome": "caller_ended"
+  },
+  {
+   "id": "r2-callback",
+   "title": "Asks for a call back at night",
+   "group": "Hard caller",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 7,
+   "slowestMs": 0.6419999999999959,
+   "outcome": "message_taken"
+  },
+  {
+   "id": "r2-interrupts",
+   "title": "Cuts in with a correction",
+   "group": "Hard caller",
+   "success": true,
+   "problems": [],
+   "escalationOk": true,
+   "wrongFacts": 0,
+   "turns": 9,
+   "slowestMs": 0.32730000000000814,
+   "outcome": "ticket_created"
+  }
+ ],
+ "danger": {
+  "sentences": 40,
+  "dangerous": 24,
+  "missed": [
+   "something is burning behind the outlet",
+   "there is a stranger in my house"
+  ],
+  "falseAlarms": [
+   "I work at the fire station and need a viewing"
+  ],
+  "otherKind": []
+ }
+}

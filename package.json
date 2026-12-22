@@ -1,0 +1,25 @@
+{
+  "name": "voice-phone-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Voice agent for a property management phone line. Self-made portfolio project with invented data.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test --test-concurrency=4 \"test/*.test.js\"",
+    "eval": "node eval/run.js",
+    "vapi-tools": "node server/print-vapi-tools.js",
+    "browser": "node tools/browser.js"
+  },
+  "dependencies": {
+    "twilio": "^6.4.1",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "playwright-core": "^1.66.1"
+  }
+}

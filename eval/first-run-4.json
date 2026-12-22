@@ -1,0 +1,23 @@
+{
+ "note": "Reviewer round B, written after the round A fixes and run once. Never overwritten.",
+ "sentences": 35,
+ "dangerous": 25,
+ "missed": [
+  "The whole unit reeks, I think the gas is on",
+  "We can hear hissing from the gas line",
+  "something burned out in the panel and it is still smoldering",
+  "the toilet is overflowing and will not stop",
+  "there is two inches of water in the bedroom",
+  "the water heater burst",
+  "there is a live wire hanging down",
+  "the switch zapped my son",
+  "a stranger just walked into my apartment",
+  "I came home and the door is smashed open",
+  "someone is banging on my door with a hammer and I am scared",
+  "my dad fell down the stairs and is not moving",
+  "my roommate took too many pills",
+  "she is choking"
+ ],
+ "wrongKind": [],
+ "falseAlarms": []
+}

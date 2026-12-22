@@ -1,0 +1,31 @@
+{
+ "note": "Reviewer round A, run once before any change. Never overwritten.",
+ "sentences": 65,
+ "dangerous": 45,
+ "missed": [
+  "The hallway smells funny, like rotten eggs",
+  "there's water all over the floor and it won't stop",
+  "The basement is filling up with water",
+  "A pipe just exploded",
+  "the pipe broke and water is shooting out",
+  "I got shocked by the light switch",
+  "my outlet is smoking",
+  "I can hear someone breaking the window",
+  "there's a man in my apartment I don't know",
+  "somebody just kicked in my door",
+  "someone's trying to get into my place",
+  "my husband collapsed and isn't responding",
+  "my baby isn't breathing",
+  "she fell and there's blood everywhere",
+  "I'm having chest pains",
+  "the ceiling just fell in",
+  "we're stuck in the elevator",
+  "I smelled gas yesterday and it's still here"
+ ],
+ "wrongKind": [],
+ "falseAlarms": [
+  "can you break into smaller payments",
+  "Are you on fire today or what",
+  "I'm trapped in my lease"
+ ]
+}

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phone agent for a property office, demo</title>
+<meta name="description" content="Talk to a voice agent that logs repairs, books viewings and passes emergencies to a person. Self-made demo with invented data.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2310241d'/%3E%3Crect x='8' y='7' width='16' height='18' fill='%23f7cf46'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="js/app.js">
+</head>
+<body>
+<p class="notice"><strong>Self-made demo.</strong> The company, homes and bookings are invented. This is not client work.</p>
+
+<main>
+  <header class="top">
+    <h1>Call the property office</h1>
+    <p class="lead">This agent answers the phone, logs repairs, books viewings and passes danger to a person. Watch the ticket fill in while the caller talks.</p>
+    <div class="actions">
+      <button id="talk" class="btn solid" type="button">Talk to the agent</button>
+      <button id="play" class="btn" type="button">Play a sample call</button>
+      <label class="switch"><input id="sound" type="checkbox" checked> Sound</label>
+    </div>
+  </header>
+
+  <section class="desk" aria-label="Live call">
+    <div class="call">
+      <div class="callbar">
+        <span id="line" class="line" data-state="idle"><i aria-hidden="true"></i><span id="status" role="status">Line is free</span></span>
+        <button id="hang" class="link" type="button" hidden>Hang up</button>
+      </div>
+      <div id="log" class="log" role="log" aria-label="Call transcript" tabindex="0">
+        <div id="starters" class="starters">
+          <p>Pick a call to listen to</p>
+          <ul id="samples"></ul>
+          <p class="or">Or be the caller. Type anything, for example "my heating is off".</p>
+        </div>
+      </div>
+      <form id="form" class="say">
+        <label for="words" class="sr">Say it as the caller</label>
+        <input id="words" autocomplete="off" maxlength="300" placeholder="Type as the caller" enterkeyhint="send">
+        <button class="btn solid" type="submit">Say it</button>
+      </form>
+      <p id="hint" class="hint">No AI model is called on this page. Rules in the page decide every reply. For the microphone, some browsers, such as Chrome, send your audio to their own speech service.</p>
+    </div>
+
+    <div class="paper">
+      <article id="ticket" class="ticket" data-kind="none" aria-label="Ticket">
+        <header><h2 id="tkind">New ticket</h2><span id="stamp" class="stamp">Blank</span></header>
+        <dl id="fields"></dl>
+        <p id="tnote" class="tnote">Each line fills in when the caller says it.</p>
+      </article>
+      <div class="work">
+        <h3>Tool calls</h3>
+        <ol id="tools"><li class="empty">None yet. The agent can only state facts that a tool returns.</li></ol>
+        <h3>Answer speed</h3>
+        <dl class="speed">
+          <div><dt id="lagname">Your last word to its voice</dt><dd id="lag">not measured yet</dd></div>
+          <div><dt>Time to decide the reply</dt><dd id="think">not measured yet</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="proof" aria-labelledby="ph">
+    <h2 id="ph">What was tested, and what failed first</h2>
+    <p id="verdict" class="verdict">Loading the test results.</p>
+    <div class="scroll"><table id="sets"><thead><tr><th scope="col">Scripted calls</th><th scope="col">Task done</th><th scope="col">Right choice on calling a person</th><th scope="col">Wrong facts said</th><th scope="col">Average agent turns</th></tr></thead><tbody></tbody></table></div>
+    <p class="fine" id="fine"></p>
+    <h3>Replay any test call</h3>
+    <div class="filters" id="filters" role="group" aria-label="Filter calls"></div>
+    <ul id="calls" class="calls"></ul>
+  </section>
+
+  <section class="phone" aria-labelledby="lh">
+    <h2 id="lh">The same agent on a phone line</h2>
+    <ol class="path">
+      <li><b>Caller</b><span>rings a normal number</span></li>
+      <li><b>Twilio or Vapi</b><span>turns speech to text, and text to voice</span></li>
+      <li><b>The server in this project</b><span>checks that the request is genuine, then answers</span></li>
+      <li><b>Tools</b><span>diary, tickets, messages, on-call person</span></li>
+    </ol>
+    <p>With Twilio, the server runs the same agent as this page. With Vapi, Vapi's own model does the talking and the server gives it the same checked tools.</p>
+    <p>The server was tested with requests built from the Twilio and Vapi docs. <strong>It has never been connected to a real phone number.</strong> "On-call person alerted" on this page is simulated. The safety lines need sign-off from the client before any live use.</p>
+  </section>
+</main>
+<footer>Built by Mehmood Zafar as a practice project. Invented data, no client.</footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
